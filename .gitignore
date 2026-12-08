@@ -1,0 +1,11 @@
+﻿.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+TestResults/
+.env
+.env.*
+**/appsettings.Development.json
+**/appsettings.Local.json
+*.pfx
